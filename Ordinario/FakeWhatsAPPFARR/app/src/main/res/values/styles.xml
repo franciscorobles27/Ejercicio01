@@ -1,0 +1,1 @@
+<resources><style name="Theme.FakeWhatsApp" parent="Theme.MaterialComponents.DayNight.NoActionBar"><item name="colorPrimary">#075E54</item><item name="colorPrimaryVariant">#05483F</item><item name="colorSecondary">#25D366</item><item name="android:statusBarColor">#05483F</item></style></resources>

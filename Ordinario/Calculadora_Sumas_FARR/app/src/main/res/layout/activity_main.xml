@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:background="#F0F4FA">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="28dp" android:gravity="center">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Calculadora de sumas" android:textSize="28sp" android:textStyle="bold"
+            android:textColor="#173B72" android:gravity="center" android:layout_marginBottom="12dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Ingresa dos números para obtener su suma" android:textSize="16sp"
+            android:textColor="#46566B" android:gravity="center" android:layout_marginBottom="28dp"/>
+        <EditText android:id="@+id/numeroUno" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Primer número" android:inputType="numberDecimal|numberSigned"
+            android:singleLine="true" android:layout_marginBottom="16dp"/>
+        <EditText android:id="@+id/numeroDos" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Segundo número" android:inputType="numberDecimal|numberSigned"
+            android:singleLine="true" android:layout_marginBottom="22dp"/>
+        <Button android:id="@+id/botonSumar" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Sumar"/>
+        <Button android:id="@+id/botonLimpiar" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Limpiar"/>
+        <TextView android:id="@+id/resultado" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Resultado: —" android:textSize="23sp"
+            android:textStyle="bold" android:textColor="#173B72" android:gravity="center"
+            android:layout_marginTop="28dp"/>
+    </LinearLayout>
+</ScrollView>

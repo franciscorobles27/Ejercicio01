@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#0B0F1A">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <TextView android:id="@+id/backRelative" android:layout_width="wrap_content" android:layout_height="52dp" android:gravity="center_vertical" android:text="←  VOLVER AL LAB" android:textSize="16sp" android:textColor="#FF536E" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="02 / RELATIVELAYOUT" android:textColor="#FF536E" android:textStyle="bold" android:layout_marginTop="20dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tarjeta de astronauta" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="28sp" android:layout_marginTop="10dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Cada elemento se acomoda con relación a otro elemento o al contenedor." android:textColor="#A9B9D3" android:textSize="15sp" android:layout_marginTop="12dp" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="270dp" android:background="@drawable/bg_card" android:padding="18dp" android:layout_marginTop="28dp">
+            <TextView android:id="@+id/relativeAvatar" android:layout_width="72dp" android:layout_height="72dp" android:text="👩‍🚀" android:textSize="42sp" android:gravity="center" android:background="@drawable/bg_panel" />
+            <TextView android:id="@+id/relativeName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toEndOf="@id/relativeAvatar" android:layout_alignTop="@id/relativeAvatar" android:layout_marginStart="16dp" android:text="CAPITÁN ROBLES" android:textStyle="bold" android:textColor="#FFFFFF" android:textSize="18sp" />
+            <TextView android:id="@+id/relativeRole" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/relativeName" android:layout_toEndOf="@id/relativeAvatar" android:layout_marginStart="16dp" android:layout_marginTop="6dp" android:text="Piloto de exploración" android:textColor="#A9B9D3" android:textSize="13sp" />
+            <TextView android:id="@+id/relativeDivider" android:layout_width="match_parent" android:layout_height="1dp" android:layout_below="@id/relativeAvatar" android:layout_marginTop="24dp" android:background="#465773" />
+            <TextView android:id="@+id/relativeBottomLeft" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/relativeDivider" android:layout_alignParentStart="true" android:layout_marginTop="20dp" android:text="ESTADO: ACTIVO" android:textStyle="bold" android:textColor="#6DE1AD" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/relativeDivider" android:layout_alignParentEnd="true" android:layout_marginTop="20dp" android:text="ID #004" android:textColor="#FF7288" />
+        </RelativeLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Observa: el nombre está a la derecha del avatar; el cargo está debajo del nombre; el estado y el ID están alineados a los extremos." android:textColor="#91A6C8" android:layout_marginTop="24dp" android:textSize="14sp" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#0B0F1A">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <TextView android:id="@+id/backFrame" android:layout_width="wrap_content" android:layout_height="52dp" android:gravity="center_vertical" android:text="←  VOLVER AL LAB" android:textSize="16sp" android:textColor="#FF536E" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="03 / FRAMELAYOUT" android:textColor="#FF536E" android:textStyle="bold" android:layout_marginTop="20dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Radar espacial" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="30sp" android:layout_marginTop="10dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Varios elementos ocupan el mismo espacio y se dibujan uno encima de otro." android:textColor="#A9B9D3" android:textSize="15sp" android:layout_marginTop="12dp" />
+        <FrameLayout android:layout_width="match_parent" android:layout_height="330dp" android:layout_marginTop="25dp" android:background="@drawable/bg_card">
+            <TextView android:layout_width="match_parent" android:layout_height="match_parent" android:text="◎" android:gravity="center" android:textSize="210sp" android:textColor="#30415C" />
+            <TextView android:layout_width="match_parent" android:layout_height="match_parent" android:text="🚀" android:gravity="center" android:textSize="72sp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="● EN VIVO" android:textStyle="bold" android:textColor="#6DE1AD" android:layout_gravity="top|start" android:layout_margin="18dp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SECTOR 07" android:textColor="#FFFFFF" android:layout_gravity="bottom|start" android:layout_margin="18dp" />
+            <TextView android:id="@+id/frameOverlay" android:layout_width="match_parent" android:layout_height="match_parent" android:text="⚠ ALERTA DE METEORITOS" android:textSize="22sp" android:textStyle="bold" android:gravity="center" android:textColor="#FFFFFF" android:background="#DCE82947" android:visibility="gone" />
+        </FrameLayout>
+        <Button android:id="@+id/frameToggle" android:layout_width="match_parent" android:layout_height="55dp" android:layout_marginTop="22dp" android:text="MOSTRAR / OCULTAR ALERTA" android:textColor="#FFFFFF" android:backgroundTint="#D82745" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="El radar, el cohete y las etiquetas están superpuestos. El botón agrega o quita otra capa de alerta." android:textColor="#91A6C8" android:layout_marginTop="20dp" android:textSize="14sp" />
+    </LinearLayout>
+</ScrollView>

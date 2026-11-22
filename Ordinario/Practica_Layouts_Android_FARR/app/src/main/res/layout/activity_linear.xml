@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#0B0F1A">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <TextView android:id="@+id/backLinear" android:layout_width="wrap_content" android:layout_height="52dp" android:gravity="center_vertical" android:text="←  VOLVER AL LAB" android:textSize="16sp" android:textColor="#FF536E" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="01 / LINEARLAYOUT" android:textColor="#FF536E" android:textStyle="bold" android:layout_marginTop="20dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Control de misión" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="30sp" android:layout_marginTop="10dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Organiza elementos uno debajo del otro (vertical) o uno al lado del otro (horizontal)." android:textColor="#A9B9D3" android:textSize="15sp" android:layout_marginTop="12dp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="20dp" android:layout_marginTop="25dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="COLUMNA VERTICAL ↓" android:textColor="#FF7288" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="🚀  Sistema de navegación" android:textColor="#FFFFFF" android:textSize="20sp" android:layout_marginTop="20dp" />
+            <TextView android:id="@+id/linearStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="● Esperando instrucciones" android:textColor="#A9B9D3" android:layout_marginTop="14dp" android:layout_marginBottom="20dp" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/linearStart" android:layout_width="0dp" android:layout_weight="1" android:layout_height="55dp" android:text="INICIAR" android:textColor="#FFFFFF" android:backgroundTint="#D82745" />
+                <Button android:id="@+id/linearReset" android:layout_width="0dp" android:layout_weight="1" android:layout_height="55dp" android:text="REINICIAR" android:textColor="#FFFFFF" android:backgroundTint="#364967" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="En este ejemplo, toda la pantalla es una columna vertical. Los dos botones están dentro de otra fila horizontal." android:textColor="#91A6C8" android:layout_marginTop="24dp" android:textSize="14sp" />
+    </LinearLayout>
+</ScrollView>

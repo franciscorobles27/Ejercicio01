@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:background="#F2F6FA">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="22dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="VERT HORIZON" android:textSize="13sp" android:textStyle="bold"
+            android:textColor="#2476B9" android:letterSpacing="0.16" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" android:text="Ciclo de vida de Android"
+            android:textSize="27sp" android:textStyle="bold" android:textColor="#10243B" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:text="Escribe un dato, muéstralo y gira el teléfono para comprobar si se conserva."
+            android:textSize="15sp" android:textColor="#475569" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="28dp" android:text="Dato de prueba" android:textStyle="bold"
+            android:textColor="#10243B" android:textSize="16sp" />
+        <EditText android:id="@+id/editDato" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="8dp"
+            android:hint="Escribe algo aquí" android:inputType="textCapSentences"
+            android:singleLine="true" android:padding="12dp" android:backgroundTint="#2476B9" />
+        <Button android:id="@+id/btnMostrar" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="14dp"
+            android:text="Mostrar dato" android:textAllCaps="false" />
+        <TextView android:id="@+id/txtResultado" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="16dp"
+            android:padding="16dp" android:background="#E1ECF8"
+            android:text="El dato aparecerá aquí" android:textColor="#10243B"
+            android:textSize="16sp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="26dp" android:text="Eventos del ciclo de vida"
+            android:textStyle="bold" android:textSize="19sp" android:textColor="#10243B" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="7dp" android:text="Los eventos se muestran en pantalla, en mensajes Toast y en Logcat con la etiqueta VertHorizonFARR."
+            android:textColor="#475569" android:textSize="13sp" />
+        <TextView android:id="@+id/txtEventos" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="12dp"
+            android:padding="16dp" android:background="#FFFFFF"
+            android:text="Esperando eventos..." android:textColor="#10243B"
+            android:textSize="14sp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="22dp" android:text="Consejo: gira el dispositivo con la rotación automática activada."
+            android:textSize="13sp" android:textColor="#64748B" />
+    </LinearLayout>
+</ScrollView>

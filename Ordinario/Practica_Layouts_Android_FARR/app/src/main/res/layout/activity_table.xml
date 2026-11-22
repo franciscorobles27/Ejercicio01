@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#0B0F1A">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <TextView android:id="@+id/backTable" android:layout_width="wrap_content" android:layout_height="52dp" android:gravity="center_vertical" android:text="←  VOLVER AL LAB" android:textSize="16sp" android:textColor="#FF536E" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="04 / TABLELAYOUT" android:textColor="#FF536E" android:textStyle="bold" android:layout_marginTop="20dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Registro de misión" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="30sp" android:layout_marginTop="10dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Un formulario organizado por filas y columnas, como una tabla." android:textColor="#A9B9D3" android:textSize="15sp" android:layout_marginTop="12dp" />
+        <TableLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:stretchColumns="1" android:background="@drawable/bg_card" android:padding="12dp" android:layout_marginTop="25dp">
+            <TableRow android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PILOTO" android:textColor="#FFFFFF" android:textSize="12sp" android:padding="8dp" />
+                <EditText android:id="@+id/tableName" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:singleLine="true" android:hint="Tu nombre" android:textColor="#FFFFFF" android:textColorHint="#8797B2" android:inputType="textPersonName" android:textSize="14sp" />
+            </TableRow>
+            <TableRow android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PLANETA" android:textColor="#FFFFFF" android:textSize="12sp" android:padding="8dp" />
+                <EditText android:id="@+id/tablePlanet" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:singleLine="true" android:hint="Ej. Marte" android:textColor="#FFFFFF" android:textColorHint="#8797B2" android:inputType="textCapWords" android:textSize="14sp" />
+            </TableRow>
+            <TableRow android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="NIVEL" android:textColor="#FFFFFF" android:textSize="12sp" android:padding="8dp" />
+                <EditText android:id="@+id/tableLevel" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:singleLine="true" android:hint="Ej. 5" android:textColor="#FFFFFF" android:textColorHint="#8797B2" android:inputType="number" android:textSize="14sp" />
+            </TableRow>
+        </TableLayout>
+        <Button android:id="@+id/tableSave" android:layout_width="match_parent" android:layout_height="55dp" android:layout_marginTop="22dp" android:text="REGISTRAR MISIÓN" android:textColor="#FFFFFF" android:backgroundTint="#D82745" />
+        <TextView android:id="@+id/tableResult" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Esperando datos del formulario..." android:textColor="#6DE1AD" android:textSize="15sp" android:layout_marginTop="22dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Cada TableRow representa una fila; las etiquetas y campos forman dos columnas." android:textColor="#91A6C8" android:layout_marginTop="22dp" android:textSize="14sp" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="#0B0F1A">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="✦  ROBLES DESIGN LAB" android:textColor="#FF536E" android:textStyle="bold" android:textSize="15sp" android:layout_marginTop="25dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="LABORATORIO DE
+LAYOUTS" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="34sp" android:layout_marginTop="14dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Explora las 4 formas de organizar una interfaz en Android." android:textColor="#A9B9D3" android:textSize="16sp" android:layout_marginTop="12dp" android:layout_marginBottom="25dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="01  /  DISTRIBUCIÓN EN FILAS Y COLUMNAS" android:textColor="#91A6C8" android:textSize="11sp" android:layout_marginBottom="6dp" />
+        <Button android:id="@+id/btnLinear" android:layout_width="match_parent" android:layout_height="60dp" android:text="↕  LINEAR LAYOUT" android:textColor="#FFFFFF" android:textAllCaps="false" android:textSize="17sp" android:backgroundTint="#D82745" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="02  /  POSICIÓN RESPECTO A OTROS" android:textColor="#91A6C8" android:textSize="11sp" android:layout_marginTop="20dp" android:layout_marginBottom="6dp" />
+        <Button android:id="@+id/btnRelative" android:layout_width="match_parent" android:layout_height="60dp" android:text="⊞  RELATIVE LAYOUT" android:textColor="#FFFFFF" android:textAllCaps="false" android:textSize="17sp" android:backgroundTint="#D82745" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="03  /  ELEMENTOS SUPERPUESTOS" android:textColor="#91A6C8" android:textSize="11sp" android:layout_marginTop="20dp" android:layout_marginBottom="6dp" />
+        <Button android:id="@+id/btnFrame" android:layout_width="match_parent" android:layout_height="60dp" android:text="▣  FRAME LAYOUT" android:textColor="#FFFFFF" android:textAllCaps="false" android:textSize="17sp" android:backgroundTint="#D82745" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="04  /  FORMULARIO EN TABLA" android:textColor="#91A6C8" android:textSize="11sp" android:layout_marginTop="20dp" android:layout_marginBottom="6dp" />
+        <Button android:id="@+id/btnTable" android:layout_width="match_parent" android:layout_height="60dp" android:text="▦  TABLE LAYOUT" android:textColor="#FFFFFF" android:textAllCaps="false" android:textSize="17sp" android:backgroundTint="#D82745" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ANDROID · KOTLIN · XML  |  4 ACTIVITIES + INICIO" android:textColor="#71829F" android:gravity="center" android:textSize="11sp" android:layout_marginTop="35dp" />
+    </LinearLayout>
+</ScrollView>
